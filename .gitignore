@@ -1,0 +1,8 @@
+# Identifiants (base de données, e-mail) : ne jamais publier
+includes/config.php
+
+# Polices sous licence « usage personnel » : non redistribuables
+fonts/*PERSONAL USE*
+
+.DS_Store
+Thumbs.db

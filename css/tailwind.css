@@ -1,0 +1,22 @@
+@font-face {
+  font-family: 'MaPolice';
+  src: url('/fonts/MADE Mirage Regular PERSONAL USE.otf') format('truetype');
+  font-display: "MADE Mirage Regular PERSONAL USE";
+  font-weight: normal;
+  font-style: normal;
+}
+@theme {
+  --font-display: "MADE Mirage Regular PERSONAL USE", sans-serif; 
+}
+
+@font-face {
+  font-family: 'MaPolice';
+  src: url('/fonts/Social Media Circled.ttf') format('truetype');
+  font-display: "Social Media Circled";
+  font-weight: normal;
+  font-style: normal;
+}
+@theme {
+  --font-display: "Social Media Circled", sans-serif; 
+}
+
