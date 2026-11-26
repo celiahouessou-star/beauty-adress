@@ -3,6 +3,8 @@
 Site e-commerce réalisé dans le cadre de mon **Master 1 Produit et Service Multimédia**
 (Université Marie et Louis Pasteur, Montbéliard) : conception de l'interface et développement complet.
 
+🌐 **Site en ligne : https://beautyadress.infinityfreeapp.com**
+
 👉 Portfolio : https://celiahouessou-star.github.io/portfolio/
 
 ## Fonctionnalités
