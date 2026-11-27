@@ -123,7 +123,7 @@ $favoritesCount = isset($_SESSION['favorites'])
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <title>Beaty Adress</title>
+  <title>Beauty Adress</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
