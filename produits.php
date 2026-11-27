@@ -129,7 +129,7 @@ $categories = $categoriesStmt->fetchAll(PDO::FETCH_ASSOC);
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <title>Beaty Adress - Produits</title>
+  <title>Beauty Adress - Produits</title>
   <!-- Chargement de Tailwind CSS via CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- Chargement de la police Google Fonts Inter -->
